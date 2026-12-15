@@ -1,5 +1,7 @@
 # 💵 Personal Capital Card by [@iantrich](https://www.github.com/iantrich)
 
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=pc-card&category=plugin)
+
 [![GitHub Release][releases-shield]][releases]
 [![License][license-shield]](LICENSE.md)
 
@@ -30,6 +32,8 @@ https://twitter.com/_developit/status/1090364879377260544
 | ---- | ---- | ------- | -----------
 | type | string | **Required** | `custom:pc-card`
 | title | string | **Optional** | Card title
+
+<!-- ha-marketplace:exclude-start -->
 
 ## Installation
 
@@ -77,3 +81,5 @@ Add a custom element in your `ui-lovelace.yaml`
 [releases]: https://github.com/custom-cards/pc-card/releases
 [twitter]: https://img.shields.io/twitter/follow/iantrich.svg?style=social
 [github]: https://img.shields.io/github/followers/iantrich.svg?style=social
+
+<!-- ha-marketplace:exclude-end -->
